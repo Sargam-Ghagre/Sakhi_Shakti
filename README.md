@@ -1,4 +1,4 @@
-# 🌸 SakhiShakti — Rural Women's Safety, Health & Empowerment Platform
+# SakhiShakti — Rural Women's Safety, Health & Empowerment Platform
 
 <div align="center">
 
@@ -9,27 +9,27 @@
 
 **A production-ready, zero-paid-API platform empowering rural Indian women with safety tools, health intelligence, government scheme discovery, and community support.**
 
-[🚀 Live Demo](#) · [📖 Documentation](#architecture) · [🤝 Contribute](#contributing)
+[Live Demo](#) · [Documentation](#architecture) · [Contribute](#contributing)
 
 </div>
 
 ---
 
-## ✨ Features
+## Features
 
 | Module | Description |
 |--------|-------------|
-| 🆘 **SOS Safety** | One-tap emergency calls (112/181/108), live GPS map (OpenStreetMap/Leaflet), SMS alert with coordinates |
-| 🏥 **Health Hub** | Age-wise health cards with TTS, PCOS AI risk screener, period tracker, random doctor video connect |
-| 📋 **Govt Schemes** | 11 central and state schemes (PMMVY, JSY, Ladli Behna…) with eligibility checker & step-by-step apply guide |
-| 🤝 **Community** | Support requests, UPI donations with QR code, clothes donation pickup |
-| 🌐 **i18n** | English + Hindi, scalable to all 22 Scheduled Indian Languages |
-| 🌙 **Themes** | Full Dark/Light mode, mobile-first rural UX |
-| 📡 **Offline PWA** | Emergency helplines cached for offline access |
+| **SOS Safety** | One-tap emergency calls (112/181/108), live GPS map (OpenStreetMap/Leaflet), SMS alert with coordinates |
+| **Health Hub** | Age-wise health cards with TTS, PCOS AI risk screener, period tracker, random doctor video connect |
+| **Govt Schemes** | 11 central and state schemes (PMMVY, JSY, Ladli Behna…) with eligibility checker & step-by-step apply guide |
+| **Community** | Support requests, UPI donations with QR code, clothes donation pickup |
+| **i18n** | English + Hindi, scalable to all 22 Scheduled Indian Languages |
+| **Themes** | Full Dark/Light mode, mobile-first rural UX |
+| **Offline PWA** | Emergency helplines cached for offline access |
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 SakhiShakti/
@@ -57,7 +57,7 @@ SakhiShakti/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -124,7 +124,7 @@ npm run dev
 
 ---
 
-## 👤 Demo Accounts
+## Demo Accounts
 
 | Role | Email | Password |
 |------|-------|----------|
@@ -135,7 +135,7 @@ npm run dev
 
 ---
 
-## 🔌 API Reference
+## API Reference
 
 ### ML Service (Port 8000)
 
@@ -164,7 +164,7 @@ New sign-ups receive the `USER` role. Doctor, volunteer, and administrator accou
 
 ---
 
-## 🌐 Internationalization
+## Internationalization
 
 The app ships with **English** and **Hindi** dictionaries and a scalable i18n architecture:
 
@@ -181,7 +181,7 @@ Add a new language by creating `<lang-code>.json` following the same key structu
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! Here's how to collaborate on GitHub:
 
@@ -209,7 +209,7 @@ git push origin feature/your-feature-name
 
 ---
 
-## 📄 License
+## License
 
 MIT License — Free to use, modify, and distribute.
 
